@@ -5,13 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="theme-color" content="#1b6b46">
 <meta name="description" content="تطبيق ويب محلي لإدارة وتفعيل مشتركي وكروت بوابة NBtel بسرعة وأمان.">
-<title>تفعيل NBtel</title>
+<title>NB TEL</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b6b46'/%3E%3Cpath d='m9 17 5 5 9-12' fill='none' stroke='%23fff' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NB TEL">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <!-- الخط اختياري: إذا لم يتوفر الإنترنت يظهر خط الجهاز ولا يتأخر فتح التطبيق -->
 <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=9">
-<script>try{var s=JSON.parse(localStorage.getItem("nbtel_settings_v8")||"{}"),t=s.themeMode||localStorage.getItem("nbtel_theme")||"system",d=t==="dark"||(t==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.classList.add("dark");}catch(_){}</script>
+<link rel="stylesheet" href="style.css?v=12">
+<script>try{var s=JSON.parse(localStorage.getItem("nbtel_settings_v8")||"{}"),t=s.themeMode||localStorage.getItem("nbtel_theme")||"light",d=t==="dark"||(t==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.classList.add("dark");}catch(_){}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -55,8 +60,7 @@
 <main id="login" hidden>
   <button id="loginTheme" class="login-theme" type="button" aria-label="تبديل المظهر"><svg><use href="#i-theme"/></svg></button>
   <form id="loginForm" class="login-box">
-    <div class="brand-mark" aria-hidden="true"><svg><use href="#i-check"/></svg></div>
-    <h1>تفعيل NBtel</h1>
+    <h1 class="brand-logo"><img src="icons/logo.png" alt="NB TEL" width="600" height="130"></h1>
     <p class="login-sub">ادخل بحساب الوكيل لإدارة المشتركين والكروت</p>
     <p id="loginMsg" class="msg error" role="alert" hidden></p>
     <label for="user" class="field-label">اسم المستخدم</label>
@@ -72,7 +76,7 @@
       <button class="btn grey" id="loginBack" type="button" hidden>رجوع إلى حساباتي</button>
     </div>
     <div class="login-foot">
-      <span id="healthStatus">الإصدار 9.1</span>
+      <span id="healthStatus">الإصدار 10</span>
       <button id="healthCheck" class="health-link" type="button"><svg><use href="#i-shield"/></svg>فحص الاتصال</button>
     </div>
   </form>
@@ -207,6 +211,6 @@
 <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
 <div id="toast" role="status" popover="manual"></div>
 
-<script src="app.js?v=10"></script>
+<script src="app.js?v=13"></script>
 </body>
 </html>
