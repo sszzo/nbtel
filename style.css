@@ -1003,6 +1003,16 @@ dialog::backdrop {
 .dev-mark { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 16px; background: var(--primary-soft); color: var(--primary); }
 .dev-mark svg { width: 26px; height: 26px; }
 .card.about { margin-bottom: 10px; }
+.brand-logo { display: block; margin: 0 auto 4px; padding: 10px 16px; width: min(100%, 300px); border-radius: 14px; background: #fff; }
+.brand-logo img { display: block; width: 100%; height: auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.install-bar { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; padding: 10px 12px; border: 1px solid var(--primary-line); border-radius: 14px; background: var(--primary-soft); }
+.install-bar .dev-mark { width: 40px; height: 40px; border-radius: 12px; flex: none; background: var(--surface); }
+.install-bar .dev-mark svg { width: 20px; height: 20px; }
+.install-text { flex: 1; font-weight: 700; font-size: 14px; line-height: 1.4; }
+.install-text small { display: block; font-weight: 500; font-size: 12px; color: var(--text-2); }
+.install-bar .btn { width: auto; flex: none; }
+.install-bar .x { width: 36px; height: 36px; flex: none; }
 .card.about .check, #sheet .check { margin-top: 10px; font-size: 14px; }
 
 /* ---------- صفحة الفحص: 4 مشتركين في كل صف ---------- */
