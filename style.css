@@ -1761,3 +1761,8 @@ dialog .day-group .s-card { background: var(--surface-2); }
 .co-price .btn { width: 84px; } dialog [data-start] + input, dialog input[type=date] { margin-top: 0; } .seg-row + input[type=date] { margin-top: 8px !important; } .seg-row ~ .msg.note { margin-top: 8px; }
 .icon-btn.danger { border: 0; }
 .c-row { width: 100%; }
+/* شاشة التحميل: الشعار في وسط الشاشة */
+#cloud.splash { grid-template-columns: 1fr; }
+.splash .login-box { justify-content: center; align-items: center; text-align: center; padding-block: 24px; }
+.splash .brand-logo { width: 230px; margin: 0 auto 18px; }
+.splash .login-art, .splash .login-theme { display: none; }
