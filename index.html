@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="theme-color" content="#1b6b46">
-<meta name="description" content="إدارة وتفعيل مشتركي وكروت بوابة NBtel، مع دفتر ديون يعمل بدون إنترنت.">
+<meta name="description" content="إدارة وتفعيل مشتركي وكروت بوابة NBTEL، مع دفتر ديون يعمل بدون إنترنت.">
 <title>NB TEL</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <!-- الخط اختياري: إذا لم يتوفر الإنترنت يظهر خط الجهاز ولا يتأخر فتح التطبيق -->
 <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=19">
+<link rel="stylesheet" href="style.css?v=23">
 <script>try{var s=JSON.parse(localStorage.getItem("nbtel_settings_v8")||"{}"),t=s.themeMode||localStorage.getItem("nbtel_theme")||"light",d=t==="dark"||(t==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.classList.add("dark");}catch(_){}</script>
 </head>
 <body>
@@ -58,6 +58,8 @@
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4m0 10v4M3 12h4m10 0h4m-3.2-6.8-2.8 2.8m-6 6-2.8 2.8m0-11.6 2.8 2.8m6 6 2.8 2.8"/></symbol>
   <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
   <symbol id="i-logout" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l-5-5 5-5M5 12h11"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-8ZM9.5 20.5V14h5v6.5"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4ZM13.5 6.5l4 4"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></symbol>
   <symbol id="i-tools" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
   <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></symbol>
@@ -89,7 +91,7 @@
       <button class="btn soft" id="debtOpen" type="button"><svg><use href="#i-money"/></svg>فتح دفتر الديون (يعمل بدون إنترنت)</button>
     </div>
     <div class="login-foot">
-      <span id="healthStatus">الإصدار 14</span>
+      <span id="healthStatus">الإصدار 16.1</span>
       <button id="healthCheck" class="health-link" type="button"><svg><use href="#i-shield"/></svg>فحص الاتصال</button>
     </div>
   </form>
@@ -173,7 +175,7 @@
             <select id="debtSort" aria-label="ترتيب الديون">
               <option value="debt">الأكبر دينًا</option>
               <option value="nopay">الأطول بلا تسديد</option>
-              <option value="expiry">الأقرب انتهاءً في NBtel</option>
+              <option value="expiry">الأقرب انتهاءً في NBTEL</option>
               <option value="name">الاسم أبجديًا</option>
             </select>
           </div>
@@ -241,6 +243,7 @@
   </main>
 
   <nav aria-label="الصفحات">
+    <button type="button" data-view="home"><svg><use href="#i-home"/></svg>الرئيسية</button>
     <button type="button" data-view="users"><svg><use href="#i-users"/></svg>المشتركون</button>
     <button type="button" data-view="debts"><svg><use href="#i-money"/></svg>الديون</button>
     <button type="button" data-view="ping"><svg><use href="#i-signal"/></svg>الفحص</button>
@@ -253,6 +256,6 @@
 <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
 <div id="toast" role="status" popover="manual"></div>
 
-<script src="app.js?v=21"></script>
+<script src="app.js?v=25"></script>
 </body>
 </html>
