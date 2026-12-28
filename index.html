@@ -15,8 +15,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <!-- الخط اختياري: إذا لم يتوفر الإنترنت يظهر خط الجهاز ولا يتأخر فتح التطبيق -->
 <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=24">
-<script>try{var s=JSON.parse(localStorage.getItem("nbtel_settings_v8")||"{}"),t=s.themeMode||localStorage.getItem("nbtel_theme")||"light",d=t==="dark"||(t==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.classList.add("dark");if(s.color)document.documentElement.dataset.color=s.color;}catch(_){}</script>
+<link rel="stylesheet" href="style.css?v=27">
+<script>try{var s=JSON.parse(localStorage.getItem("nbtel_settings_v8")||"{}"),t=s.themeMode||localStorage.getItem("nbtel_theme")||"light",d=t==="dark"||(t==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.classList.add("dark");if(s.color)document.documentElement.dataset.color=s.color;if(s.bigText)document.documentElement.classList.add("big-text");}catch(_){}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -72,6 +72,12 @@
 <main id="cloud" hidden>
   <button class="login-theme" type="button" aria-label="تبديل المظهر" onclick="document.getElementById('loginTheme').click()"><svg><use href="#i-theme"/></svg></button>
   <div id="cloudBox" class="login-box"></div>
+  <aside class="login-art" aria-hidden="true">
+    <p>اعرف من ينتهي اشتراكه<br>قبل أن يتصل بك</p>
+    <div><span class="d-box danger"><b>5</b><span>ساعات</span></span><i></i><em></em></div>
+    <div><span class="d-box warn"><b>2</b><span>يومان</span></span><i></i><em></em></div>
+    <div><span class="d-box ok"><b>24</b><span>يومًا</span></span><i></i><em></em></div>
+  </aside>
 </main>
 
 <main id="login" hidden>
@@ -79,6 +85,7 @@
   <form id="loginForm" class="login-box">
     <h1 class="brand-logo"><img src="icons/logo.png" alt="NB TEL" width="600" height="130"></h1>
     <div id="loginCtx" hidden></div>
+    <h2 class="auth-title" id="loginTitle">تسجيل الدخول</h2>
     <p class="login-sub" id="loginSub">ادخل بحساب الوكيل لإدارة المشتركين والكروت</p>
     <p id="loginMsg" class="msg error" role="alert" hidden></p>
     <label for="user" class="field-label" id="userLbl">اسم المستخدم</label>
@@ -95,10 +102,16 @@
       <button class="btn soft" id="debtOpen" type="button"><svg><use href="#i-money"/></svg>فتح دفتر الديون (يعمل بدون إنترنت)</button>
     </div>
     <div class="login-foot">
-      <span id="healthStatus">الإصدار 17</span>
+      <span id="healthStatus">الإصدار 19</span>
       <button id="healthCheck" class="health-link" type="button"><svg><use href="#i-shield"/></svg>فحص الاتصال</button>
     </div>
   </form>
+  <aside class="login-art" aria-hidden="true">
+    <p>اعرف من ينتهي اشتراكه<br>قبل أن يتصل بك</p>
+    <div><span class="d-box danger"><b>5</b><span>ساعات</span></span><i></i><em></em></div>
+    <div><span class="d-box warn"><b>2</b><span>يومان</span></span><i></i><em></em></div>
+    <div><span class="d-box ok"><b>24</b><span>يومًا</span></span><i></i><em></em></div>
+  </aside>
 </main>
 
 <div id="app" class="page" hidden>
@@ -130,9 +143,10 @@
 
       <div id="cardHead" hidden>
         <div id="cardSummary"></div>
-        <div class="tabs two" role="tablist">
+        <div class="tabs three" role="tablist">
           <button role="tab" data-cards="groups">المجموعات</button>
-          <button role="tab" data-cards="used">الكروت المفعّلة</button>
+          <button role="tab" data-cards="company">ديون الشركة</button>
+          <button role="tab" data-cards="used">المفعّلة</button>
         </div>
       </div>
 
@@ -252,6 +266,6 @@
 <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
 <div id="toast" role="status" popover="manual"></div>
 
-<script src="app.js?v=26"></script>
+<script src="app.js?v=29"></script>
 </body>
 </html>
