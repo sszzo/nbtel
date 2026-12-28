@@ -15,8 +15,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <!-- الخط اختياري: إذا لم يتوفر الإنترنت يظهر خط الجهاز ولا يتأخر فتح التطبيق -->
 <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=23">
-<script>try{var s=JSON.parse(localStorage.getItem("nbtel_settings_v8")||"{}"),t=s.themeMode||localStorage.getItem("nbtel_theme")||"light",d=t==="dark"||(t==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.classList.add("dark");}catch(_){}</script>
+<link rel="stylesheet" href="style.css?v=24">
+<script>try{var s=JSON.parse(localStorage.getItem("nbtel_settings_v8")||"{}"),t=s.themeMode||localStorage.getItem("nbtel_theme")||"light",d=t==="dark"||(t==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.classList.add("dark");if(s.color)document.documentElement.dataset.color=s.color;}catch(_){}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -58,6 +58,10 @@
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4m0 10v4M3 12h4m10 0h4m-3.2-6.8-2.8 2.8m-6 6-2.8 2.8m0-11.6 2.8 2.8m6 6 2.8 2.8"/></symbol>
   <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
   <symbol id="i-logout" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l-5-5 5-5M5 12h11"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></symbol>
+  <symbol id="i-dots" viewBox="0 0 24 24"><path stroke-width="3" d="M12 5.5v.01M12 12v.01M12 18.5v.01"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><path d="M5 4.5h14A1.5 1.5 0 0 1 20.5 6v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6A1.5 1.5 0 0 1 5 4.5ZM4 16l4.5-4.5 4 4L15 13l5 4.5M15.5 8.6v.01"/></symbol>
   <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-8ZM9.5 20.5V14h5v6.5"/></symbol>
   <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4ZM13.5 6.5l4 4"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></symbol>
@@ -91,7 +95,7 @@
       <button class="btn soft" id="debtOpen" type="button"><svg><use href="#i-money"/></svg>فتح دفتر الديون (يعمل بدون إنترنت)</button>
     </div>
     <div class="login-foot">
-      <span id="healthStatus">الإصدار 16.1</span>
+      <span id="healthStatus">الإصدار 17</span>
       <button id="healthCheck" class="health-link" type="button"><svg><use href="#i-shield"/></svg>فحص الاتصال</button>
     </div>
   </form>
@@ -99,35 +103,20 @@
 
 <div id="app" class="page" hidden>
   <header class="tools">
-    <div class="tools-row">
-      <div class="page-head">
-        <span class="page-ic" id="pageIc" aria-hidden="true"></span>
-        <span class="page-meta">
-          <b id="pageName">المشتركون</b>
-          <button id="pageCtx" class="page-ctx" type="button"></button>
-        </span>
-      </div>
-      <button id="themeBtn" class="tool-icon" type="button" aria-label="تبديل المظهر"><svg><use href="#i-theme"/></svg></button>
-      <button id="refresh" class="tool-icon" type="button" aria-label="تحديث البيانات"><svg><use href="#i-refresh"/></svg></button>
-    </div>
-    <div class="tools-sub">
-      <div class="method-toggle" role="group" aria-label="طريقة التفعيل">
-        <button id="methodCredit" type="button" aria-pressed="true"><svg><use href="#i-money"/></svg>رصيد</button>
-        <button id="methodCard" type="button" aria-pressed="false"><svg><use href="#i-card"/></svg>كروت</button>
-      </div>
+    <div class="page-meta">
+      <h1 id="pageName">المشتركون</h1>
       <span class="sync-label"><i id="syncDot" class="sync-dot"></i><span id="syncText">جاهز</span></span>
     </div>
+    <button id="pageCtx" class="page-ctx" type="button"></button>
+    <button id="add" class="btn ink sm" type="button"><svg><use href="#i-plus"/></svg>مشترك جديد</button>
+    <button id="debtTools" class="tool-icon" type="button" aria-label="أدوات الديون" title="أدوات الديون: الأسعار، النسخ الاحتياطي، الاستيراد" hidden><svg><use href="#i-tools"/></svg></button>
+    <button id="themeBtn" class="tool-icon" type="button" aria-label="تبديل المظهر"><svg><use href="#i-theme"/></svg></button>
+    <button id="refresh" class="tool-icon" type="button" aria-label="تحديث البيانات"><svg><use href="#i-refresh"/></svg></button>
   </header>
 
+  <div id="pull" aria-hidden="true"><svg><use href="#i-refresh"/></svg></div>
   <main>
     <section class="panel" id="controls">
-      <div class="tabs" id="userTabs" role="tablist">
-        <button role="tab" data-tab="all"><b>–</b>الكل</button>
-        <button role="tab" data-tab="soon"><b>–</b>ينتهي قريبًا</button>
-        <button role="tab" data-tab="expired"><b>–</b>منتهي</button>
-        <button role="tab" data-tab="active"><b>–</b>فعّال</button>
-      </div>
-
       <div id="offlineHead" hidden>
         <div id="offlineSummary"></div>
         <div class="filter-row">
@@ -144,13 +133,6 @@
         <div class="tabs two" role="tablist">
           <button role="tab" data-cards="groups">المجموعات</button>
           <button role="tab" data-cards="used">الكروت المفعّلة</button>
-        </div>
-        <div class="filter-row" id="groupFilterRow">
-          <select id="groupFilter" aria-label="عرض المجموعات">
-            <option value="all">كل المجموعات</option>
-            <option value="open">فيها كروت متاحة</option>
-            <option value="done">منتهية أو موقوفة</option>
-          </select>
         </div>
       </div>
 
@@ -170,14 +152,6 @@
             <button type="button" class="chip" data-dfilter="clear" aria-pressed="false">خالصون <b>–</b></button>
             <button type="button" class="chip" data-dfilter="unlinked" aria-pressed="false">غير مربوطين <b>–</b></button>
             <button type="button" class="chip" data-dfilter="deleted" aria-pressed="false" hidden>محذوفون <b>–</b></button>
-          </div>
-          <div class="filter-row">
-            <select id="debtSort" aria-label="ترتيب الديون">
-              <option value="debt">الأكبر دينًا</option>
-              <option value="nopay">الأطول بلا تسديد</option>
-              <option value="expiry">الأقرب انتهاءً في NBTEL</option>
-              <option value="name">الاسم أبجديًا</option>
-            </select>
           </div>
         </div>
       </div>
@@ -203,8 +177,21 @@
           <input id="search" type="search" autocomplete="off" aria-label="بحث">
           <button id="searchClear" class="input-action" type="button" aria-label="مسح البحث" hidden><svg><use href="#i-close"/></svg></button>
         </div>
+        <button id="filterBtn" class="tool-icon" type="button" aria-label="الترتيب والتصفية" aria-expanded="false" aria-controls="filterBox"><svg><use href="#i-filter"/></svg></button>
       </div>
 
+      <div class="chips" id="userTabs" role="group" aria-label="تصفية المشتركين">
+        <button type="button" class="chip" data-tab="all">الكل <b>–</b></button>
+        <button type="button" class="chip" data-tab="soon">ينتهي قريبًا <b>–</b></button>
+        <button type="button" class="chip" data-tab="expired">منتهي <b>–</b></button>
+        <button type="button" class="chip" data-tab="active">فعّال <b>–</b></button>
+        <i class="chip-sep" aria-hidden="true"></i>
+        <button type="button" class="chip on" data-online="on" aria-pressed="false"><i class="dot"></i>متصل <b>–</b></button>
+        <button type="button" class="chip off" data-online="off" aria-pressed="false">غير متصل <b>–</b></button>
+      </div>
+      <button id="dayChip" class="day-chip" type="button" hidden></button>
+
+      <div id="filterBox" class="filter-box" hidden>
       <div class="filter-row" id="filterRow">
         <select id="profileFilter" aria-label="تصفية حسب الباقة">
           <option value="">كل الباقات</option>
@@ -217,17 +204,25 @@
         </select>
       </div>
 
-      <div class="seg-filter" id="userOnlineChips" role="group" aria-label="حالة الاتصال">
-        <button type="button" data-online="all" aria-pressed="true"><svg><use href="#i-users"/></svg><span class="sf-t"><span>الكل</span><b>–</b></span></button>
-        <button type="button" data-online="on" class="on" aria-pressed="false"><svg><use href="#i-wifi"/></svg><span class="sf-t"><span>متصل الآن</span><b>–</b></span></button>
-        <button type="button" data-online="off" class="off" aria-pressed="false"><svg><use href="#i-off"/></svg><span class="sf-t"><span>غير متصل</span><b>–</b></span></button>
-      </div>
-
-      <div class="toolbar-actions" id="toolbarActions">
-        <button id="add" class="btn main sm" type="button"><svg><use href="#i-plus"/></svg>إضافة مشترك</button>
-        <button id="debtTools" class="btn grey sm icon-btn" type="button" aria-label="أدوات الديون" title="أدوات الديون: الأسعار، النسخ الاحتياطي، الاستيراد" hidden><svg><use href="#i-tools"/></svg></button>
-        <button id="exportBtn" class="btn grey sm icon-btn" type="button" aria-label="تصدير CSV" title="تصدير CSV"><svg><use href="#i-download"/></svg></button>
-        <span id="resultCount" class="result-count"></span>
+        <div class="filter-row" id="groupFilterRow">
+          <select id="groupFilter" aria-label="عرض المجموعات">
+            <option value="all">كل المجموعات</option>
+            <option value="open">فيها كروت متاحة</option>
+            <option value="done">منتهية أو موقوفة</option>
+          </select>
+        </div>
+          <div class="filter-row" id="debtSortRow">
+            <select id="debtSort" aria-label="ترتيب الديون">
+              <option value="debt">الأكبر دينًا</option>
+              <option value="nopay">الأطول بلا تسديد</option>
+              <option value="expiry">الأقرب انتهاءً في NBTEL</option>
+              <option value="name">الاسم أبجديًا</option>
+            </select>
+          </div>
+        <div class="toolbar-actions" id="toolbarActions">
+          <span id="resultCount" class="result-count"></span>
+          <button id="exportBtn" class="btn grey sm" type="button"><svg><use href="#i-download"/></svg>تصدير CSV</button>
+        </div>
       </div>
     </section>
 
@@ -243,6 +238,7 @@
   </main>
 
   <nav aria-label="الصفحات">
+    <img class="nav-logo" src="icons/logo.png" alt="NB TEL" width="600" height="130">
     <button type="button" data-view="home"><svg><use href="#i-home"/></svg>الرئيسية</button>
     <button type="button" data-view="users"><svg><use href="#i-users"/></svg>المشتركون</button>
     <button type="button" data-view="debts"><svg><use href="#i-money"/></svg>الديون</button>
@@ -256,6 +252,6 @@
 <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
 <div id="toast" role="status" popover="manual"></div>
 
-<script src="app.js?v=25"></script>
+<script src="app.js?v=26"></script>
 </body>
 </html>
